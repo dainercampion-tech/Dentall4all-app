@@ -1,0 +1,29 @@
+{
+  "name": "DENTAL4ALL — Gestión Clínica Interna",
+  "short_name": "DENTAL4ALL",
+  "description": "Aplicación web progresiva de administración, expediente clínico, odontograma FDI, agenda y caja interna para consultorio dental.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F9FB",
+  "theme_color": "#4A90A4",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "categories": ["medical", "productivity", "business"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%234A90A4'/%3E%3Cpath fill='%23FFFFFF' d='M96 34c-26 0-44 17-44 41 0 15 6 28 11 43 5 15 7 37 16 39 7 1 11-12 13-25 1-7 2-12 4-12s3 5 4 12c2 13 6 26 13 25 9-2 11-24 16-39 5-15 11-28 11-43 0-24-18-41-44-41z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%234A90A4'/%3E%3Cpath fill='%23FFFFFF' d='M256 90c-70 0-118 45-118 110 0 40 16 75 30 115 14 40 19 99 43 104 19 4 30-32 35-67 3-19 5-32 11-32s8 13 11 32c5 35 16 71 35 67 24-5 29-64 43-104 14-40 30-75 30-115 0-65-48-110-118-110z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
